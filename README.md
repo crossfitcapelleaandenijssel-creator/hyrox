@@ -1,0 +1,2 @@
+# hyrox
+Hyrox eindtijd calculator
